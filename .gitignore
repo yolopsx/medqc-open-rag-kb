@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# LibreOffice 临时锁文件
+.~lock.*
+
+# 本地配置和批量导入结果
+.env
+.env.*
+/manuals/
+/manual-library.json
+/import-report.json

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "guide-who-needs",
+    "title": "医疗器械需求评估（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241501385",
+    "date": "2011-01-01",
+    "summary": "从服务需求和现有条件出发，系统评估医疗器械需求。",
+    "body": [
+      "该技术系列文件将医疗器械需求评估放在卫生服务与技术管理背景中，帮助决策者明确需要解决的服务问题及现有能力。",
+      "应用时可结合机构服务定位、已有设备、人员及保障条件组织多方评估；国际资料须结合国内规定和本地情境使用。"
+    ],
+    "aliases": [],
+    "tags": [
+      "需求评估",
+      "规划"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-procurement",
+    "title": "医疗器械采购流程资源指南（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241501378",
+    "date": "2011-01-01",
+    "summary": "介绍医疗器械采购的过程和资源，强调透明、规范与责任。",
+    "body": [
+      "WHO 的采购指南以医疗器械为重点，整理采购过程中的良好实践资源，服务采购人员和卫生服务机构。",
+      "设备选购应联系实际需求、配套条件与后续使用保障，采购过程中的本地程序及要求仍应以适用规定为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "采购",
+      "全生命周期"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-inventory",
+    "title": "医疗设备台账管理导论（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications-detail-redirect/9789241501392",
+    "date": "2011-01-01",
+    "summary": "介绍设备台账管理在维保体系中的基础作用。",
+    "body": [
+      "该文件与设备维护及计算机化维保系统两份文件构成相互关联的指导资料，帮助医疗机构建立或改进设备管理。",
+      "台账可为设备识别、位置管理和服务历史提供基础；数据质量、持续更新及管理责任影响台账的实际价值。"
+    ],
+    "aliases": [],
+    "tags": [
+      "设备台账",
+      "信息管理"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-maintenance",
+    "title": "医疗设备维护计划概述（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241501538",
+    "date": "2011-12-31",
+    "summary": "介绍检查、预防性维护和故障修复组成的设备维护计划。",
+    "body": [
+      "WHO 将设备检查、预防性维护与故障修复作为维护策略的不同组成部分，并强调计划、组织与实施。",
+      "一次检查只能反映检查时的状况，不能保证将来不发生故障；应结合风险、资源、制造商资料和适用标准安排维护。"
+    ],
+    "aliases": [],
+    "tags": [
+      "预防性维护",
+      "维修",
+      "安全检查"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-cmms",
+    "title": "计算机化维护管理系统（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241501415",
+    "date": "2012-01-01",
+    "summary": "介绍计算机化维护管理系统的信息组成及管理用途。",
+    "body": [
+      "WHO 介绍的计算机化维护管理系统以设备台账为基础，可记录服务历史、预防性维护、绩效指标与成本等信息。",
+      "系统的具体字段应适应机构实际工作；仅有软件不能替代数据维护、工程人员判断和现场维护。2025 年更新资料可与本文件一同参考。"
+    ],
+    "aliases": [],
+    "tags": [
+      "CMMS",
+      "设备台账",
+      "维保"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-inventory-maintenance",
+    "title": "医疗器械台账与维护管理信息系统（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240111257",
+    "date": "2025-06-04",
+    "summary": "整合并更新医疗器械台账及维护信息系统的指导。",
+    "body": [
+      "该文件在早期设备台账与计算机化维护管理资料基础上，结合数字系统和数据驱动维护等发展进行更新。",
+      "从需求、采购和入院检查，到培训、维护及退役，设备信息需要跨环节衔接；建设系统应同时考虑数据质量和工作流程。"
+    ],
+    "aliases": [],
+    "tags": [
+      "设备台账",
+      "维保",
+      "信息系统"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-decommission",
+    "title": "医疗器械退役管理（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241517041",
+    "date": "2019-02-01",
+    "summary": "提供判断设备何时、为何以及如何退役的管理参考。",
+    "body": [
+      "WHO 退役指南介绍医疗器械退出使用的决策过程及辅助工具，关注退役理由、时机和处理方式。",
+      "机构可在评估安全、性能与后续保障后，依照适用的资产和环保制度组织退役、记录与处置；不能仅凭设备年限作唯一判断。"
+    ],
+    "aliases": [],
+    "tags": [
+      "退役",
+      "报废",
+      "全生命周期"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-engineers",
+    "title": "医疗器械人力资源：生物医学工程师的作用（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241565479",
+    "date": "2022-08-31",
+    "summary": "介绍生物医学工程人员在医疗器械生命周期中的多种角色。",
+    "body": [
+      "WHO 文件讨论工程人员在医疗器械从构想到使用过程中承担的多种职责，涵盖不同国家的相关工程师与技术人员。",
+      "机构规划人员能力时可同时考虑设备管理、技术保障、培训和跨专业协作，具体岗位和资质应遵循所在地区要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "医工人才",
+      "培训",
+      "临床工程"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-policy",
+    "title": "医疗器械政策制定指南第二版（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240114401",
+    "date": "2025-11-12",
+    "summary": "介绍医疗器械政策制定，并补充可持续性与数字健康等内容。",
+    "body": [
+      "WHO 第二版更新政策框架，讨论监管、卫生技术评估、技术管理及医疗器械命名等主题。",
+      "该文件面向政策和体系建设；机构可借鉴其以需求、执行和评价相衔接的思路，不能将国际政策建议直接等同国内法律。"
+    ],
+    "aliases": [],
+    "tags": [
+      "政策",
+      "治理",
+      "卫生技术管理"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-hta",
+    "title": "医疗器械卫生技术评估第二版（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240110878",
+    "date": "2025-05-30",
+    "summary": "介绍多学科卫生技术评估如何支持设备决策。",
+    "body": [
+      "WHO 将卫生技术评估描述为多学科过程，可综合考虑临床、经济、伦理和社会影响，支持技术引入等决策。",
+      "设备采购论证可借鉴其证据综合思路，将技术性能与实际需求、资源投入及组织影响共同考虑；具体决策仍需本地证据。"
+    ],
+    "aliases": [],
+    "tags": [
+      "卫生技术评估",
+      "采购论证"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-donation",
+    "title": "医疗器械捐赠：征求和提供的考虑因素第二版（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240093621",
+    "date": "2024-07-29",
+    "summary": "明确捐赠双方在捐赠前、中、后的考虑事项与责任。",
+    "body": [
+      "WHO 第二版更新医疗器械捐赠相关证据，讨论不适当捐赠带来的风险、捐赠双方责任及各阶段步骤。",
+      "接收设备前可核对实际需求、设备状态、附件、培训和维护支持，并依据本地适用的接收与资产管理制度办理。"
+    ],
+    "aliases": [],
+    "tags": [
+      "捐赠",
+      "接收",
+      "适宜性"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-spec-guide",
+    "title": "WHO 医疗器械技术规格用户指南",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/m/item/user-guide-who-technical-specification-for-medical-devices",
+    "date": "2014-06-02",
+    "summary": "说明如何使用 WHO 医疗器械技术规格信息。",
+    "body": [
+      "该指南面向医工人员、管理者、规划和采购人员等，介绍技术规格在采购、维护规划、培训和技术信息检索中的用途。",
+      "通用规格应根据实际使用场景及本地要求进行核对和调整，不能把它直接视为某一型号的合格判定结论。"
+    ],
+    "aliases": [],
+    "tags": [
+      "技术规格",
+      "采购",
+      "培训"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-radiotherapy-spec",
+    "title": "放疗设备技术规格（WHO 与 IAEA）",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "世界卫生组织（WHO）与国际原子能机构（IAEA）",
+    "source_url": "https://www.who.int/publications/i/item/9789240019980",
+    "date": "2021-03-05",
+    "summary": "提供放疗设备配置与技术规格规划框架。",
+    "body": [
+      "WHO 与国际原子能机构发布的文件，为放疗设备规划提供按资源情境考虑的设备组合和技术规格参考。",
+      "设备采购与服务建设涉及场地、人员、配套和安全管理，应结合现行国内法规标准以及专业团队意见进行。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放疗设备",
+      "配置",
+      "技术规格"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-radiotherapy-sustain",
+    "title": "放疗设施和设备的可持续管理（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240075061",
+    "date": "2023-10-04",
+    "summary": "面向多专业团队提供放疗设施与设备持续运行管理指导。",
+    "body": [
+      "文件针对设备购置后仍可能面临的设施和运行管理困难，提供放疗设备及设施可持续管理参考。",
+      "适用团队包括医学物理、临床、医工、财务和规划人员；管理工作需覆盖设备及其依赖的场地与保障条件。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放疗设备",
+      "运行保障",
+      "多学科"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-oxygen-spec",
+    "title": "氧疗设备技术规格与指南（WHO 与 UNICEF）",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "世界卫生组织（WHO）与联合国儿童基金会（UNICEF）",
+    "source_url": "https://www.who.int/publications/i/item/9789241516914",
+    "date": "2019-01-14",
+    "summary": "为氧疗相关设备的选择、采购、使用和维护提供参考。",
+    "body": [
+      "WHO 与 UNICEF 文件覆盖多类氧疗相关产品的技术规格，以及系统设备选择、采购、使用与维护。",
+      "院内工作可将设备与供电、附件、维护等配套条件一起考虑；具体配置和技术要求应核对适用版本及本地标准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "氧疗设备",
+      "采购",
+      "维保"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-concentrator",
+    "title": "制氧机技术规格（WHO）",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789241509886",
+    "date": "2015-09-09",
+    "summary": "介绍制氧机选择、采购、使用及维护的管理考虑。",
+    "body": [
+      "WHO 文件围绕制氧机的适宜选型、采购、使用和维护，为管理者及技术人员提供参考。",
+      "运行保障应结合实际供电环境、维护能力和设备说明；文献中的历史规格不自动等同当前国内设备验收限值。"
+    ],
+    "aliases": [],
+    "tags": [
+      "制氧机",
+      "维护",
+      "选型"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-covid-devices",
+    "title": "COVID-19 应对优先医疗器械及技术规格（WHO）",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/WHO-2019-nCoV-MedDev-TS-O2T.V2",
+    "date": "2020-11-19",
+    "summary": "提供特定应急背景下的医疗器械清单与技术特征参考。",
+    "body": [
+      "WHO 针对当时的 COVID-19 应对制定优先医疗器械清单，涉及监护、输注、影像及呼吸相关设备等，并列出技术和配套信息。",
+      "这是一份特定时期的临时指导，适合回顾应急设备规划方法；不能不加核对地当作现行通用配置或治疗要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "应急",
+      "设备配置",
+      "技术规格"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-atlas",
+    "title": "全球医疗器械图谱 2022（WHO）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/publications/i/item/9789240062207",
+    "date": "2022-11-25",
+    "summary": "汇集各国医疗器械政策、监管、台账及工程人力状况。",
+    "body": [
+      "WHO 全球图谱为决策者提供各国医疗器械有关制度与资源的概况，包括政策、清单、命名、评估和工程人员等。",
+      "图谱是特定调查时期的参考资料，适合了解体系差异；各国数据并非当前实时数据，引用具体数字需核对调查口径。"
+    ],
+    "aliases": [],
+    "tags": [
+      "国际比较",
+      "医疗器械管理",
+      "人力资源"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-who-nomenclature",
+    "title": "医疗器械命名与编码（WHO 专题）",
+    "category": "标准共识",
+    "kind": "机构指南",
+    "issuer": "世界卫生组织（WHO）",
+    "source_url": "https://www.who.int/teams/health-product-and-policy-standards/access-to-assistive-technology-medical-devices/medical-devices/nomenclature",
+    "date": "",
+    "summary": "介绍医疗器械规范化命名和编码在信息共享中的作用。",
+    "body": [
+      "WHO 解释设备命名和编码如何支持识别、监管、采购、供应链、追溯及信息交流，并说明其使用的命名体系。",
+      "机构整合资产台账和维修记录时，可建立统一名称与编码映射，保留原始数据并管理映射变更；具体编码适用性需另行核对。"
+    ],
+    "aliases": [],
+    "tags": [
+      "命名",
+      "编码",
+      "数据治理"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "国际",
+    "status": "官方发布"
+  },
+  {
+    "id": "guide-nhc-safety",
+    "title": "医疗器械安全管理 WS/T 654—2019",
+    "category": "标准共识",
+    "kind": "技术指南",
+    "issuer": "国家卫生健康委员会",
+    "source_url": "https://www.nhc.gov.cn/wjw/s9495/202003/87dbcbdd4ab74c02b4222e73c02f987f.shtml",
+    "date": "2019-10-18",
+    "summary": "卫生行业标准，涵盖有源医疗器械使用阶段的安全管理。",
+    "body": [
+      "该标准涵盖医疗机构有源医疗器械安全管理，包括组织职责、管理制度、风险管理以及相关性能检测和维护要求。",
+      "医疗设备的周期性及修理后测试应关注标准第 8.2.5 条及其规范性引用文件；医疗场所设施等电位联结要求与设备测试限值属于不同对象。实施时应核对现行版本及适用范围。"
+    ],
+    "aliases": [],
+    "tags": [
+      "医疗器械",
+      "安全管理",
+      "风险管理"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  }
+]

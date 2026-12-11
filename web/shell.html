@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>医疗器械知识库 · MedQC</title>
+  <style>{{STYLES}}</style>
+</head>
+<body>
+  <a class="skip-link" href="#search">跳到检索</a>
+  <header class="top-bar">
+    <div class="page top-content">
+      <a class="signature" href="#" aria-label="MedQC 知识库首页">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>MedQC</span>
+      </a>
+      <div class="top-actions">
+        <span class="offline-label"><i aria-hidden="true"></i>离线检索</span>
+        <button class="outline-button" id="import-open" type="button"><span aria-hidden="true">＋</span> 导入本地资料</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">医疗器械知识库</h1>
+      <p class="subtitle" id="inventory"></p>
+      <form class="search-form" id="search-form" role="search">
+        <label class="visually-hidden" for="search">搜索设备型号、标准号或关键词</label>
+        <span class="magnifier" aria-hidden="true"></span>
+        <input type="search" id="search" name="q" autocomplete="off" placeholder="搜索设备型号、标准号或关键词">
+        <kbd id="shortcut" aria-hidden="true">⌘ K</kbd>
+        <button class="solid-button" type="submit">搜索</button>
+      </form>
+      <div class="quick" id="samples" aria-label="试试这些搜索">
+        <button type="button" data-query="WS/T 654">WS/T 654</button>
+        <button type="button" data-query="乙类大型医用设备">乙类大型医用设备</button>
+        <button type="button" data-query="呼吸机">呼吸机</button>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="资料与正文">
+      <div class="controls">
+        <nav class="tabs" id="categories" aria-label="资料分类"></nav>
+        <div class="filters">
+          <label id="pdf-filter" class="pdf-filter" hidden><input id="pdf-only" type="checkbox">仅本地 PDF</label>
+          <label class="visually-hidden" for="brand">按品牌筛选</label>
+          <select id="brand"><option value="">全部品牌</option></select>
+          <label class="visually-hidden" for="kind">按资料类型筛选</label>
+          <select id="kind"><option value="">全部类型</option></select>
+        </div>
+      </div>
+      <p class="scope-warning" id="scope-warning" role="status" hidden></p>
+
+      <div class="split">
+        <section class="results-pane" aria-labelledby="result-heading">
+          <div class="pane-title">
+            <h2 id="result-heading">资料目录</h2>
+            <span id="result-count" role="status"></span>
+          </div>
+          <ul id="results" class="results"></ul>
+          <div class="empty" id="empty" hidden>
+            <p>未找到符合条件的资料。</p>
+            <button class="outline-button" id="reset" type="button">清除筛选和关键词</button>
+          </div>
+          <button class="outline-button more" id="show-more" type="button" hidden>加载更多</button>
+        </section>
+
+        <section class="detail-pane" id="detail" aria-label="资料详情" tabindex="-1">
+        </section>
+      </div>
+    </section>
+    <footer class="footer">
+      <span id="version">MedQC</span>
+      <span>正式引用以来源原文为准。维修与放行按本机构流程执行。</span>
+    </footer>
+  </main>
+
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form">
+      <div class="dialog-head">
+        <h2 id="import-title">导入本地资料</h2>
+        <button class="icon-button" id="import-close" type="button" aria-label="关闭">×</button>
+      </div>
+      <p>文件留在当前页面。填写准确品牌和型号，才能关联同型号资料。</p>
+      <div class="form-grid">
+        <label class="wide">资料标题<input name="title" required maxlength="180"></label>
+        <label>品牌<input name="brand" required maxlength="100" placeholder="例如 迈瑞"></label>
+        <label>型号<input name="model" required maxlength="140" placeholder="例如 SV300"></label>
+        <label>设备类型或主题<input name="tags" maxlength="140" placeholder="例如 呼吸机"></label>
+        <label>资料类型<select name="kind"><option>本地手册</option><option>使用说明书</option><option>维修手册</option><option>本地技术资料</option></select></label>
+        <label class="wide">选择文本或 Markdown<input type="file" id="file-input" accept=".txt,.md,.markdown,text/plain,text/markdown"></label>
+        <label class="wide">或粘贴正文<textarea name="text" rows="5" maxlength="300000" placeholder="可从你有权使用的 PDF 中复制可选文字"></textarea></label>
+      </div>
+      <p class="form-error" id="import-error" role="alert"></p>
+      <div class="dialog-actions"><button class="solid-button" type="submit">导入并查看</button></div>
+    </form>
+  </dialog>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+  <script type="application/json" id="dataset">{{DATA}}</script>
+  <script>{{SEARCH}}</script>
+  <script>{{APP}}</script>
+</body>
+</html>

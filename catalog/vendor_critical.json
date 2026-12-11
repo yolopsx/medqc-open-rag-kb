@@ -1,0 +1,885 @@
+[
+  {
+    "id": "crit-mindray-sv800-manual",
+    "title": "迈瑞 SV800 呼吸机操作手册",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/content/dam/xpace/en_gb/resources/downloads/education/education-svseries/SV800-Operators-Manual.pdf",
+    "date": "",
+    "summary": "厂商公开英文手册，介绍设备组成、适用范围与技术规格；应核对在用设备软件版本。",
+    "body": [
+      "厂商公开英文手册，介绍设备组成、适用范围与技术规格；应核对在用设备软件版本。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV800"
+    ],
+    "region": "国际",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "crit-mindray-sv300-manual",
+    "title": "迈瑞 SV300 呼吸机操作手册",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/content/dam/xpace/en_gb/resources/downloads/education/education-svseries/SV300-Operators-Manual.pdf",
+    "date": "",
+    "summary": "厂商公开英文操作手册，说明书基于最大配置，部分内容可能不适用于具体设备。",
+    "body": [
+      "厂商公开英文操作手册，说明书基于最大配置，部分内容可能不适用于具体设备。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV300"
+    ],
+    "region": "国际",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "crit-mindray-sv900-700",
+    "title": "迈瑞 SV900/SV700 呼吸机产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/en/products/ventilators/sv900-sv700",
+    "date": "",
+    "summary": "厂商的 SV900 与 SV700 系列页面，含相关产品资料入口。",
+    "body": [
+      "厂商的 SV900 与 SV700 系列页面，含相关产品资料入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV900",
+      "SV700"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-mindray-sv900",
+    "title": "迈瑞 SV900 呼吸机北美产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/na/products/ventilator-solutions/critical-care/sv900/",
+    "date": "",
+    "summary": "SV900 重症呼吸机的北美产品资料，列出产品特征及资源入口。",
+    "body": [
+      "SV900 重症呼吸机的北美产品资料，列出产品特征及资源入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV900"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-mindray-manual-index",
+    "title": "迈瑞北美操作手册目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/na/service-and-support/training-and-education/resource-library/technical-documents/operators-manuals/",
+    "date": "",
+    "summary": "厂商按产品列出操作手册、修订版与发布日期；下载时注意地区及软件版本。",
+    "body": [
+      "厂商按产品列出操作手册、修订版与发布日期；下载时注意地区及软件版本。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机和麻醉机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV70",
+      "SV700",
+      "SV900",
+      "A4",
+      "A5",
+      "A7",
+      "A8",
+      "A9"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-mindray-ventilator-index",
+    "title": "迈瑞呼吸机产品及资源目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/en/products/ventilators",
+    "date": "",
+    "summary": "厂商呼吸机系列目录，提供产品页面和资料入口。",
+    "body": [
+      "厂商呼吸机系列目录，提供产品页面和资料入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV900",
+      "SV700",
+      "SV800",
+      "SV600",
+      "SV300",
+      "SV300 Pro",
+      "TV50"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-mindray-sv-training",
+    "title": "迈瑞 SV 系列资源目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/en_gb/services/education/education-sv-series.html",
+    "date": "",
+    "summary": "厂商教育资源按型号列出培训资料，供核对配套文件，不替代设备原厂培训。",
+    "body": [
+      "厂商教育资源按型号列出培训资料，供核对配套文件，不替代设备原厂培训。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "SV300",
+      "SV600",
+      "SV800"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-t1-v31",
+    "title": "HAMILTON-T1 操作手册 3.1.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3Aeae677f7-72c4-4239-a242-0c102aa6a466/HAMILTON-T1_ops-manual_v3.1.x_en_10101879.02.pdf",
+    "date": "2024-09-30",
+    "summary": "官方英文手册适用于软件 3.1.x，封面列有序列号适用范围。",
+    "body": [
+      "官方英文手册适用于软件 3.1.x，封面列有序列号适用范围。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "转运呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-T1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-t1-v30",
+    "title": "HAMILTON-T1 操作手册 3.0.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3A454d12a0-2dbf-4851-962e-585e02b0079e/HAMILTON-T1_ops-manual_v3.0.x_en_10101879.00.pdf",
+    "date": "2024-04-30",
+    "summary": "官方英文手册，标注软件 3.0.x；使用时须核对随附勘误。",
+    "body": [
+      "官方英文手册，标注软件 3.0.x；使用时须核对随附勘误。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "转运呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-T1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-t1-v22-us",
+    "title": "HAMILTON-T1 美国版操作手册 2.2.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3Abef584f1-2fad-448c-81de-e83921f412da/HAMILTON-T1_ops-manual_v2.2.x_en_us_10078282.00.pdf",
+    "date": "2019-08-30",
+    "summary": "美国版英文操作手册，适用软件 2.2.x，不能直接视为其他软件版本的手册。",
+    "body": [
+      "美国版英文操作手册，适用软件 2.2.x，不能直接视为其他软件版本的手册。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "转运呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-T1"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-c1-v21",
+    "title": "HAMILTON-C1 操作手册 2.1.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3Ae45574cc-26f4-40b2-aa45-775d00a12ad8/HAMILTON-C1_ops-manual_v2.1.x_en_624326.03.pdf",
+    "date": "",
+    "summary": "官方英文操作手册，介绍设备系统组成等；请核对适用软件和补遗。",
+    "body": [
+      "官方英文操作手册，介绍设备系统组成等；请核对适用软件和补遗。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-c3-v20",
+    "title": "HAMILTON-C3 操作手册 2.0.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3A5687919f-6926-4268-aa7c-f935b513fc5b/HAMILTON-C3-ops-manual-SW2.0.x-en-624446.03.pdf",
+    "date": "",
+    "summary": "厂商英文手册及随附补遗，适用软件 2.0.x。",
+    "body": [
+      "厂商英文手册及随附补遗，适用软件 2.0.x。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C3"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-c3-v20-us",
+    "title": "HAMILTON-C3 美国版操作手册 2.0.x",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3A5b59bfcc-d870-421e-aef5-24e3864786cb/HAMILTON-C3_ops-manual_v2.0.x_en_us_10103184.00.pdf",
+    "date": "",
+    "summary": "厂商美国版英文手册，列出了设备相关文档类型。",
+    "body": [
+      "厂商美国版英文手册，列出了设备相关文档类型。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C3"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-c1-resource",
+    "title": "HAMILTON-C1 文档资源入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/en_US/Resource-center.html?category=736b1b51-b3d2-4048-a64f-9bc268167da2&resource-lang=en&tab=d7dd4b8e-1047-4c29-a404-da2b41f2fa29&ventilator=5db4d6d0-6fed-4b59-806e-edd19510d2cf",
+    "date": "",
+    "summary": "厂商资源中心按软件和地区列出操作手册、补遗及相关文件。",
+    "body": [
+      "厂商资源中心按软件和地区列出操作手册、补遗及相关文件。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C1",
+      "HAMILTON-C1 neo"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-comparison",
+    "title": "Hamilton Medical 呼吸机比较页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/en_US/Products/Compare.html",
+    "date": "",
+    "summary": "厂商比较页面列出五款呼吸机；选配及市场可用性可能不同。",
+    "body": [
+      "厂商比较页面列出五款呼吸机；选配及市场可用性可能不同。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C6",
+      "HAMILTON-C3",
+      "HAMILTON-C1",
+      "HAMILTON-T1",
+      "HAMILTON-MR1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-portfolio-brochure",
+    "title": "Hamilton Medical 通气产品组合手册",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3Ad078692d-a4ef-4a2e-be82-66e4594be4c4/Company-brochure-en-ELO20240301N.01.pdf",
+    "date": "",
+    "summary": "官方产品彩页包含不同型号功能和可选配置比较，应结合当地版本核实。",
+    "body": [
+      "官方产品彩页包含不同型号功能和可选配置比较，应结合当地版本核实。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C6",
+      "HAMILTON-C3",
+      "HAMILTON-C1",
+      "HAMILTON-T1",
+      "HAMILTON-MR1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-hamilton-neonatal-brochure",
+    "title": "Hamilton Medical 新生儿通气功能资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Hamilton Medical",
+    "source_url": "https://www.hamilton-medical.com/dam/jcr%3Ae9c6acd8-8316-40f6-a117-57286efbbb04/Neonatal-ventilation-brochure-v3.0.x_brochure_en_ELO20180806N.01.pdf",
+    "date": "",
+    "summary": "厂商资料对比所列型号的新生儿通气功能和选项，市场配置存在差异。",
+    "body": [
+      "厂商资料对比所列型号的新生儿通气功能和选项，市场配置存在差异。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "新生儿呼吸支持",
+      "厂商资料"
+    ],
+    "brands": [
+      "Hamilton Medical"
+    ],
+    "models": [
+      "HAMILTON-C6",
+      "HAMILTON-C3",
+      "HAMILTON-C1",
+      "HAMILTON-T1",
+      "HAMILTON-MR1"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-n-manual",
+    "title": "Getinge Servo-n 电子说明书检索入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Getinge",
+    "source_url": "https://eifu.getinge.com/search/",
+    "date": "",
+    "summary": "Getinge 的 eIFU 检索入口，用于查找与在用 Servo-n 匹配的电子使用说明书。",
+    "body": [
+      "原厂 eIFU 门户支持按产品标识等条件检索公开的说明书。设备实际使用时核对型号、软件版本、地区和语言，再选择适用文件。",
+      "这一条记录指向检索入口，设备旧版手册的直链在本轮复核中返回 404。可通过门户或原厂技术支持查询对应版次。"
+    ],
+    "aliases": [
+      "Servo-n 说明书",
+      "Servo-n IFU",
+      "Getinge eIFU"
+    ],
+    "tags": [
+      "新生儿呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-n"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-n-brochure",
+    "title": "Getinge Servo-n 产品彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/dam/hospital/documents/english/servo-n_product_brochure_4-32582-en.pdf",
+    "date": "",
+    "summary": "厂商非美国版产品彩页；技术规格应结合对应版本数据表。",
+    "body": [
+      "厂商非美国版产品彩页；技术规格应结合对应版本数据表。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "新生儿呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-n"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-air-brochure",
+    "title": "Getinge Servo-air 系列产品彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/dam/hospital/documents/english/mcv00110722_servo-air_brochure_us-94860-en.pdf",
+    "date": "",
+    "summary": "美国版产品彩页介绍 Servo-air 系列及其规格。",
+    "body": [
+      "美国版产品彩页介绍 Servo-air 系列及其规格。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-air",
+      "Servo-air Lite"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-air-43",
+    "title": "Getinge Servo-air 英国页面与技术资料入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/uk/products/servo-air-mechanical-ventilator/",
+    "date": "",
+    "summary": "Getinge 英国官网提供 Servo-air 的产品资料和技术文件入口。",
+    "body": [
+      "页面可查设备概览与技术资料下载入口，并列出与该系列有关的移动、供气和监测信息。",
+      "查具体配置或软件版次时，以上述页面所链接、并与设备铭牌和地区匹配的原厂文件为准。"
+    ],
+    "aliases": [
+      "Servo-air",
+      "Getinge Servo-air UK"
+    ],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-air"
+    ],
+    "region": "英国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-u",
+    "title": "Getinge Servo-u 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/us/products/servo-u-mechanical-ventilator/",
+    "date": "",
+    "summary": "厂商产品页介绍 Servo-u 重症呼吸机及资料入口。",
+    "body": [
+      "厂商产品页介绍 Servo-u 重症呼吸机及资料入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-u"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-n",
+    "title": "Getinge Servo-n 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/us/products/servo-n-neonatal-ventilator/",
+    "date": "",
+    "summary": "厂商产品页介绍 Servo-n 面向新生儿及儿童的产品定位。",
+    "body": [
+      "厂商产品页介绍 Servo-n 面向新生儿及儿童的产品定位。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "新生儿呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-n"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-air",
+    "title": "Getinge Servo-air 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/us/products/servo-air-mechanical-ventilator/",
+    "date": "",
+    "summary": "厂商产品页介绍涡轮驱动 Servo-air 及产品资料。",
+    "body": [
+      "厂商产品页介绍涡轮驱动 Servo-air 及产品资料。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-air"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-getinge-servo-air-lite",
+    "title": "Getinge Servo-air Lite 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/us/products/servo-air--lite-mechanical-ventilator/",
+    "date": "",
+    "summary": "厂商产品页介绍 Servo-air Lite 无创通气产品定位。",
+    "body": [
+      "厂商产品页介绍 Servo-air Lite 无创通气产品定位。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Servo-air Lite"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-draeger-evita-v800",
+    "title": "Dräger Evita V800 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Dräger",
+    "source_url": "https://www.draeger.com/en-us_us/Products/Evita-V800",
+    "date": "",
+    "summary": "厂商产品页提供重症呼吸机产品信息、规格及下载入口。",
+    "body": [
+      "厂商产品页提供重症呼吸机产品信息、规格及下载入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Dräger"
+    ],
+    "models": [
+      "Evita V800"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-draeger-perseus-a500",
+    "title": "Dräger Perseus A500 产品页",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Dräger",
+    "source_url": "https://www.draeger.com/en-us_us/Products/Perseus-A500",
+    "date": "",
+    "summary": "厂商麻醉机产品页，包含产品信息与资料下载入口。",
+    "body": [
+      "厂商麻醉机产品页，包含产品信息与资料下载入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "麻醉机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Dräger"
+    ],
+    "models": [
+      "Perseus A500"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-draeger-anesthesia-index",
+    "title": "Dräger 麻醉机产品目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Dräger",
+    "source_url": "https://www.draeger.com/en-us_us/Productfinder/Anaesthesia/Anaesthesia-Machines",
+    "date": "",
+    "summary": "厂商目录列出四款麻醉机，具体型号资料可从产品目录进入。",
+    "body": [
+      "厂商目录列出四款麻醉机，具体型号资料可从产品目录进入。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "麻醉机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Dräger"
+    ],
+    "models": [
+      "Atlan A350",
+      "Atlan A350 XL",
+      "Fabius MRI",
+      "Perseus A500"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-ge-anesthesia-index",
+    "title": "GE HealthCare 麻醉设备资料入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "GE HealthCare",
+    "source_url": "https://hci.gehealthcare.com/en-gb/services/perioperative-care-solutions",
+    "date": "",
+    "summary": "厂商围术期资料入口列出产品彩页与参考手册，版本和市场需核对。",
+    "body": [
+      "厂商围术期资料入口列出产品彩页与参考手册，版本和市场需核对。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "麻醉机",
+      "厂商资料"
+    ],
+    "brands": [
+      "GE HealthCare"
+    ],
+    "models": [
+      "Aisys CS²",
+      "Avance CS²",
+      "Carestation 750",
+      "Carestation 850"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-resmed-astral",
+    "title": "Resmed Astral 100/150 产品资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Resmed",
+    "source_url": "https://www.resmed.com/en-us/health-professionals/products/ventilation/astral/",
+    "date": "",
+    "summary": "厂商产品页介绍 Astral 两种型号并提供支持文档入口。",
+    "body": [
+      "厂商产品页介绍 Astral 两种型号并提供支持文档入口。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸支持",
+      "厂商资料"
+    ],
+    "brands": [
+      "Resmed"
+    ],
+    "models": [
+      "Astral 100",
+      "Astral 150"
+    ],
+    "region": "其他确证区域",
+    "status": "厂商公开"
+  },
+  {
+    "id": "crit-resmed-respiratory",
+    "title": "ResMed 呼吸支持产品资料入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Resmed",
+    "source_url": "https://ap.resmed.com/healthcare-professional/respiratory-care/respiratory-therapy",
+    "date": "",
+    "summary": "厂商呼吸治疗目录介绍 Lumis、Stellar 和 Astral 系列。",
+    "body": [
+      "厂商呼吸治疗目录介绍 Lumis、Stellar 和 Astral 系列。",
+      "请根据设备的软件版本、配置与使用地区，在厂商资料入口核对适用版本及更新。"
+    ],
+    "aliases": [],
+    "tags": [
+      "呼吸支持",
+      "厂商资料"
+    ],
+    "brands": [
+      "Resmed"
+    ],
+    "models": [
+      "Lumis",
+      "Stellar",
+      "Astral"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  }
+]

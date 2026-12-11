@@ -1,0 +1,965 @@
+[
+  {
+    "id": "mon-philips-mx750",
+    "title": "飞利浦 IntelliVue MX750 床旁监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Philips",
+    "source_url": "https://www.usa.philips.com/healthcare/product/HC866471/intellivue-mx750-bedside-patient-monitor",
+    "date": "",
+    "summary": "Philips 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Philips 发布，涉及IntelliVue MX750。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Philips"
+    ],
+    "models": [
+      "IntelliVue MX750"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-philips-mx850",
+    "title": "飞利浦 IntelliVue MX850 床旁监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Philips",
+    "source_url": "https://www.usa.philips.com/healthcare/product/HC866470/intellivue-mx850-bedside-patient-monitor",
+    "date": "",
+    "summary": "Philips 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Philips 发布，涉及IntelliVue MX850。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Philips"
+    ],
+    "models": [
+      "IntelliVue MX850"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-philips-x3",
+    "title": "飞利浦 IntelliVue X3 转运监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Philips",
+    "source_url": "https://www.usa.philips.com/healthcare/product/HC867030/intellivue-x3-patient-monitor",
+    "date": "",
+    "summary": "Philips 官方公开的转运监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Philips 发布，涉及IntelliVue X3。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "转运监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Philips"
+    ],
+    "models": [
+      "IntelliVue X3"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-philips-family",
+    "title": "飞利浦 IntelliVue 监护仪系列",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Philips",
+    "source_url": "https://www.usa.philips.com/healthcare/brand/intellivue-patient-monitors",
+    "date": "",
+    "summary": "Philips 官方公开的监护仪资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Philips 发布，涉及IntelliVue MX750、IntelliVue MX850、IntelliVue X3。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "监护仪",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Philips"
+    ],
+    "models": [
+      "IntelliVue MX750",
+      "IntelliVue MX850",
+      "IntelliVue X3"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-mindray-n-manual",
+    "title": "迈瑞 BeneVision N 系列监护仪操作手册",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/content/dam/xpace/en_us/resource-library/patient-monitoring/technical-document/continuous-patient-monitoring/H-046-011259-00-N-series-ops-manual-FDA-20.01.pdf",
+    "date": "",
+    "summary": "Mindray 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Mindray 发布，涉及BeneVision N12、BeneVision N15、BeneVision N17、BeneVision N19、BeneVision N22。",
+      "资料类型为使用说明书；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "BeneVision N12",
+      "BeneVision N15",
+      "BeneVision N17",
+      "BeneVision N19",
+      "BeneVision N22"
+    ],
+    "region": "美国",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "mon-mindray-n12-n17",
+    "title": "迈瑞 BeneVision N12 N15 N17 产品资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/na/products/patient-monitoring/continuous-patient-monitoring/high-acuity/benevision-n17-n15-n12/",
+    "date": "",
+    "summary": "Mindray 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Mindray 发布，涉及BeneVision N12、BeneVision N15、BeneVision N17。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "BeneVision N12",
+      "BeneVision N15",
+      "BeneVision N17"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-mindray-n1",
+    "title": "迈瑞 BeneVision N1 转运监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/en_gb/products/patient-monitoring/continuous-patient-monitoring/benevision-n1.html",
+    "date": "",
+    "summary": "Mindray 官方公开的转运监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Mindray 发布，涉及BeneVision N1。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "转运监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "BeneVision N1"
+    ],
+    "region": "英国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-mindray-n-modules",
+    "title": "迈瑞 BeneVision N 系列监护与模块指南",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/content/dam/xpace/en_us/products-solutions/products/patient-monitoring/continuous-patient-monitoring/high-acuity/benevision-n22-n19/resources/BeneVision-N-Series-Patient-Monitor-Modules-Guide-Rev1.0.pdf",
+    "date": "",
+    "summary": "Mindray 官方公开的监护模块资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Mindray 发布，涉及BeneVision N1、BeneVision N12、BeneVision N15、BeneVision N17、BeneVision N19、BeneVision N22。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "监护模块",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [
+      "BeneVision N1",
+      "BeneVision N12",
+      "BeneVision N15",
+      "BeneVision N17",
+      "BeneVision N19",
+      "BeneVision N22"
+    ],
+    "region": "美国",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "mon-mindray-manuals",
+    "title": "迈瑞监护产品操作手册目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Mindray",
+    "source_url": "https://www.mindray.com/na/service-and-support/training-and-education/resource-library/technical-documents/operators-manuals/",
+    "date": "",
+    "summary": "Mindray 官方公开的监护仪资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Mindray 发布，涉及该厂商相关产品系列。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "监护仪",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Mindray"
+    ],
+    "models": [],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-ge-carescape",
+    "title": "GE CARESCAPE 监护及网关设备兼容资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "GE HealthCare",
+    "source_url": "https://www.gehealthcare.com/content/dam/gehc/sitecore-migrated-assets/files/c/carescape-gateway-device-compatibility-sell-sheet.pdf",
+    "date": "",
+    "summary": "GE HealthCare 官方公开的监护联网资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 GE HealthCare 发布，涉及CARESCAPE B450、CARESCAPE B650、CARESCAPE B850、B105、B125。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "监护联网",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "GE HealthCare"
+    ],
+    "models": [
+      "CARESCAPE B450",
+      "CARESCAPE B650",
+      "CARESCAPE B850",
+      "B105",
+      "B125"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-ge-mac2000",
+    "title": "GE MAC 2000 静息心电图机",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "GE HealthCare",
+    "source_url": "https://www.gehealthcare.com/en-sg/products/mac-2000",
+    "date": "",
+    "summary": "GE HealthCare 官方公开的心电图机资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 GE HealthCare 发布，涉及MAC 2000。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "心电图机",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "GE HealthCare"
+    ],
+    "models": [
+      "MAC 2000"
+    ],
+    "region": "新加坡",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-ge-mac2000-spec",
+    "title": "GE MAC 2000 心电图机规格资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "GE HealthCare",
+    "source_url": "https://landing1.gehealthcare.com/rs/005-SHS-767/images/45351-MAC-2000-17Nov2022-4-4-Data-Sheet-LP-Diagnostic-Cardiology.pdf",
+    "date": "",
+    "summary": "GE HealthCare 官方公开的心电图机资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 GE HealthCare 发布，涉及MAC 2000。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "心电图机",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "GE HealthCare"
+    ],
+    "models": [
+      "MAC 2000"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-edan-im-series",
+    "title": "理邦 iM 系列监护仪产品彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "EDAN",
+    "source_url": "https://www.edan.com/Uploads/20241018045200_721638.pdf",
+    "date": "",
+    "summary": "EDAN 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 EDAN 发布，涉及iM50、iM60、iM70、iM80。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "EDAN"
+    ],
+    "models": [
+      "iM50",
+      "iM60",
+      "iM70",
+      "iM80"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-edan-im8",
+    "title": "理邦 iM8 系列监护仪产品资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "EDAN",
+    "source_url": "https://admin.edan.com/product/p/PM_iM8_Series.html",
+    "date": "",
+    "summary": "EDAN 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 EDAN 发布，涉及iM8。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "EDAN"
+    ],
+    "models": [
+      "iM8"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-nihon-g7",
+    "title": "日本光电 Life Scope G7 监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Nihon Kohden",
+    "source_url": "https://eu.nihonkohden.com/products/pms/Life-Scope-G7",
+    "date": "",
+    "summary": "Nihon Kohden 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Nihon Kohden 发布，涉及Life Scope G7、CSM-1700。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Nihon Kohden"
+    ],
+    "models": [
+      "Life Scope G7",
+      "CSM-1700"
+    ],
+    "region": "欧洲",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-nihon-g9",
+    "title": "日本光电 Life Scope G9 数据表与资料入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Nihon Kohden",
+    "source_url": "https://eu.nihonkohden.com/media-center",
+    "date": "",
+    "summary": "日本光电欧洲资料中心可检索 Life Scope G9 数据表。",
+    "body": [
+      "在原厂 Media Center 的 Patient Monitoring 资料分类中检索 Life Scope G9，可找到该机型的数据表入口。",
+      "亚太地区官方视频资料将 Life Scope G9 标为 CSM-1900 series；实际查阅配件和模块时以对应地区与版本文档为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Nihon Kohden"
+    ],
+    "models": [
+      "Life Scope G9"
+    ],
+    "region": "欧洲；另附亚太机型索引",
+    "status": "厂商公开",
+    "sources": [
+      {
+        "title": "日本光电新加坡型号与教程入口",
+        "url": "https://sg.nihonkohden.com/en/media-center/tutorial-videos"
+      }
+    ]
+  },
+  {
+    "id": "mon-nihon-g5-g7",
+    "title": "日本光电 Life Scope G5 和 G7 监护彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Nihon Kohden",
+    "source_url": "https://eu.nihonkohden.com/media/8YyrxpxYelqCYZObmJc66e963NAFhfSPMZnIS5r6qmQyI0kxZ8R1svF76ZWsOSI0I5A88QPbUBvTGdYj/BrochureLifeScopeG5-G7_English.pdf",
+    "date": "",
+    "summary": "Nihon Kohden 官方公开的床旁监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Nihon Kohden 发布，涉及Life Scope G5、Life Scope G7。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "床旁监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Nihon Kohden"
+    ],
+    "models": [
+      "Life Scope G5",
+      "Life Scope G7"
+    ],
+    "region": "欧洲",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-nihon-monitor-index",
+    "title": "日本光电患者监护产品目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Nihon Kohden",
+    "source_url": "https://eu.nihonkohden.com/products/pms",
+    "date": "",
+    "summary": "Nihon Kohden 官方公开的监护仪资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Nihon Kohden 发布，涉及Life Scope G7、Life Scope G5、Life Scope PT、Life Scope E7、Life Scope E5、Vismo。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "监护仪",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Nihon Kohden"
+    ],
+    "models": [
+      "Life Scope G7",
+      "Life Scope G5",
+      "Life Scope PT",
+      "Life Scope E7",
+      "Life Scope E5",
+      "Vismo"
+    ],
+    "region": "欧洲",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-masimo-rad97",
+    "title": "Masimo Rad-97 血氧监测技术资料目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Masimo",
+    "source_url": "https://techdocs.masimo.com/products/device/rad-97/",
+    "date": "",
+    "summary": "Masimo 官方公开的血氧监测资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Masimo 发布，涉及Rad-97。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血氧监测",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Masimo"
+    ],
+    "models": [
+      "Rad-97"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-masimo-rad67",
+    "title": "Masimo Rad-67 手持血氧监测仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Masimo",
+    "source_url": "https://www.masimo.com/products/handheld-solutions/rad-67/",
+    "date": "",
+    "summary": "Masimo 官方公开的血氧监测资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Masimo 发布，涉及Rad-67。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血氧监测",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Masimo"
+    ],
+    "models": [
+      "Rad-67"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-zoll-aedplus",
+    "title": "ZOLL AED Plus 自动体外除颤器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "ZOLL",
+    "source_url": "https://www.zoll.com/en-gb/products/emergency-care/aeds/aed-plus",
+    "date": "",
+    "summary": "ZOLL 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 ZOLL 发布，涉及AED Plus。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "ZOLL"
+    ],
+    "models": [
+      "AED Plus"
+    ],
+    "region": "英国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-zoll-resources",
+    "title": "ZOLL 除颤器维护与产品资源目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "ZOLL",
+    "source_url": "https://www.zoll.com/en-us/service-and-support/codedatasupport",
+    "date": "",
+    "summary": "ZOLL 官方公开的除颤器资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 ZOLL 发布，涉及AED 3、R Series、X Series。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤器",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "ZOLL"
+    ],
+    "models": [
+      "AED 3",
+      "R Series",
+      "X Series"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-cr2",
+    "title": "Stryker LIFEPAK CR2 AED 产品资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Stryker",
+    "source_url": "https://www.stryker.com/us/en/emergency-care/products/lifepak-cr2.html",
+    "date": "",
+    "summary": "Stryker 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK CR2。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK CR2"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-cr2-ifu",
+    "title": "Stryker LIFEPAK CR2 使用说明书",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Stryker",
+    "source_url": "https://www.stryker.com/content/dam/stryker/ems/resources/operating-instructions/international/3321515-028_int-eng_lpcr2_operating_instructions_with_cprinsight.pdf",
+    "date": "",
+    "summary": "Stryker 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK CR2。",
+      "资料类型为使用说明书；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK CR2"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-lifepak1000",
+    "title": "Stryker LIFEPAK 1000 除颤仪产品资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Stryker",
+    "source_url": "https://www.stryker.com/content/dam/stryker/ems/resources/data-sheets/lifepak_1000_data_sheet.pdf",
+    "date": "",
+    "summary": "Stryker 官方公开的除颤器资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK 1000。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤器",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK 1000"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-lifepak15",
+    "title": "Stryker LIFEPAK 15 监护除颤仪产品资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Stryker",
+    "source_url": "https://www.stryker.com/content/dam/stryker/ems/resources/data-sheets/lifepak_15_data_sheet.pdf",
+    "date": "",
+    "summary": "Stryker 官方公开的除颤监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK 15。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK 15"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-lifepak-cr2-sheet",
+    "title": "Stryker LIFEPAK CR2 AED 规格资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Stryker",
+    "source_url": "https://www.stryker.com/content/dam/stryker/ems/resources/data-sheets/lpcr2_data_sheet_us.pdf",
+    "date": "",
+    "summary": "Stryker 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK CR2。",
+      "资料类型为产品彩页；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK CR2"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-stryker-defib-index",
+    "title": "Stryker 除颤产品技术资料入口",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Stryker",
+    "source_url": "https://techweb.stryker.com/Defibrillator_Products/index.html",
+    "date": "",
+    "summary": "Stryker 官方公开的除颤器资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 Stryker 发布，涉及LIFEPAK 15、LIFEPAK 20e、LIFEPAK 35、LIFEPAK 1000、LIFEPAK CR2。",
+      "资料类型为资料入口；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤器",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Stryker"
+    ],
+    "models": [
+      "LIFEPAK 15",
+      "LIFEPAK 20e",
+      "LIFEPAK 35",
+      "LIFEPAK 1000",
+      "LIFEPAK CR2"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-fred-easyport",
+    "title": "SCHILLER FRED easyport plus 除颤器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/en-ca/products/fred-easyport-plus-p51",
+    "date": "",
+    "summary": "SCHILLER 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 SCHILLER 发布，涉及FRED easyport plus。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "FRED easyport plus"
+    ],
+    "region": "加拿大",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-hd7",
+    "title": "SCHILLER DEFIGARD HD-7 除颤器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/en-ca/products/defigard-hd-7-p204",
+    "date": "",
+    "summary": "SCHILLER 官方公开的除颤器资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 SCHILLER 发布，涉及DEFIGARD HD-7。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤器",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "DEFIGARD HD-7"
+    ],
+    "region": "加拿大",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-fred-pa1",
+    "title": "SCHILLER FRED PA-1 系列 AED",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/en-ca/products/fred-pa-1-fred-pa-1-online-p205",
+    "date": "",
+    "summary": "SCHILLER 官方公开的AED资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 SCHILLER 发布，涉及FRED PA-1、FRED PA-1 Online。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "FRED PA-1",
+      "FRED PA-1 Online"
+    ],
+    "region": "加拿大",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-touch7",
+    "title": "SCHILLER DEFIGARD Touch 7 除颤监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/en-ca/products/defigard-touch-7-p46",
+    "date": "",
+    "summary": "SCHILLER 官方公开的除颤监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 SCHILLER 发布，涉及DEFIGARD Touch 7。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "DEFIGARD Touch 7"
+    ],
+    "region": "加拿大",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-argus",
+    "title": "SCHILLER ARGUS PRO LifeCare 2 除颤监护仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/en-ca/products/argus-pro-lifecare-2-p202",
+    "date": "",
+    "summary": "SCHILLER 官方公开的除颤监护资料，适合核对型号及查找相应产品信息。",
+    "body": [
+      "该资料由 SCHILLER 发布，涉及ARGUS PRO LifeCare 2。",
+      "资料类型为产品资料；实际功能、配置、附件及适用范围应以对应地区、版本的厂家说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "除颤监护",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "ARGUS PRO LifeCare 2"
+    ],
+    "region": "加拿大",
+    "status": "厂商公开"
+  },
+  {
+    "id": "mon-schiller-pa1-brochure",
+    "title": "SCHILLER FRED PA-1 系列产品彩页（土耳其语）",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "SCHILLER",
+    "source_url": "https://www.schiller.ch/schiller_images_pdfs/devices/monitoring_defi_cpr/fred_pa-1-und-trainer/2.500827_2026-04_tr_fred-pa-1-online_pp_lq.pdf",
+    "date": "",
+    "summary": "SCHILLER 2026 年 4 月土耳其语彩页，列出 FRED PA-1 和 FRED PA-1 Online。",
+    "body": [
+      "彩页属于系统与选配概览。两款设备具有不同的联网能力，培训和设备核查时应区分具体型号。",
+      "技术规格及本地可供配置以对应地区的原厂使用说明书和设备标识为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "AED",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "SCHILLER"
+    ],
+    "models": [
+      "FRED PA-1",
+      "FRED PA-1 Online"
+    ],
+    "region": "土耳其语资料",
+    "status": "厂商公开",
+    "sources": [
+      {
+        "title": "厂商产品页（英语）",
+        "url": "https://www.schiller.ch/en-at/products/fred-pa-1-fred-pa-1-online-p205"
+      }
+    ]
+  }
+]

@@ -1,0 +1,763 @@
+[
+  {
+    "id": "care-zeiss-cirrus6000",
+    "title": "ZEISS CIRRUS 6000 OCT 技术资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "ZEISS",
+    "source_url": "https://www.zeiss.com/meditec/en/products/optical-coherence-tomography-devices/cirrus-6000-performance-oct/specifications.html",
+    "date": "",
+    "summary": "厂商技术页面提供眼科光学相干断层成像设备的成像模式、接口和基础规格。",
+    "body": [
+      "厂商技术页面提供眼科光学相干断层成像设备的成像模式、接口和基础规格。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼科 OCT",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "ZEISS"
+    ],
+    "models": [
+      "CIRRUS 6000"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-zeiss-clarus700",
+    "title": "ZEISS CLARUS 700 眼底照相技术资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "ZEISS",
+    "source_url": "https://www.zeiss.com/meditec/en/products/retinal-cameras/clarus-700/zeiss-clarus-700-specifications.html",
+    "date": "",
+    "summary": "厂商页面列出眼底成像模式和光学参数，适合核对成像配置。",
+    "body": [
+      "厂商页面列出眼底成像模式和光学参数，适合核对成像配置。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼底成像",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "ZEISS"
+    ],
+    "models": [
+      "CLARUS 700"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-topcon-maestro2",
+    "title": "Topcon Maestro2 OCT 与眼底相机",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Topcon Healthcare",
+    "source_url": "https://topconhealthcare.com/products/maestro2/",
+    "date": "",
+    "summary": "该设备将 OCT 与彩色眼底成像结合，原厂页面介绍其成像与工作流程。",
+    "body": [
+      "该设备将 OCT 与彩色眼底成像结合，原厂页面介绍其成像与工作流程。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼科 OCT",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Topcon Healthcare"
+    ],
+    "models": [
+      "Maestro2"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-topcon-triton",
+    "title": "Topcon Triton 眼科 OCT 系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Topcon Healthcare",
+    "source_url": "https://topconhealthcare.com/products/triton/",
+    "date": "",
+    "summary": "厂商将该系列列为多模态扫频 OCT 设备，介绍其眼底成像能力。",
+    "body": [
+      "厂商将该系列列为多模态扫频 OCT 设备，介绍其眼底成像能力。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼科 OCT",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Topcon Healthcare"
+    ],
+    "models": [
+      "Triton"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-alcon-unity",
+    "title": "Alcon UNITY VCS 和 CS 眼科手术设备",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Alcon",
+    "source_url": "https://investor.alcon.com/news-and-events/press-releases/news-details/2024/Alcons-Latest-Equipment-Breakthrough-Technologies-Unity-VCS-and-Unity-CS-Receive-U.S.-FDA-510k-Clearance/default.aspx",
+    "date": "",
+    "summary": "原厂介绍两款眼科手术系统及美国监管情况，并对比既有手术平台。",
+    "body": [
+      "原厂介绍两款眼科手术系统及美国监管情况，并对比既有手术平台。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼科手术",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Alcon"
+    ],
+    "models": [
+      "UNITY VCS",
+      "UNITY CS"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-alcon-centurion",
+    "title": "Alcon CENTURION 白内障手术系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Alcon",
+    "source_url": "https://www.alcon.com/media-release/alcon-launches-advancements-centurionr-vision-system-american-society-cataract-and/",
+    "date": "",
+    "summary": "原厂介绍白内障超声乳化手术平台以及相关手柄配套技术。",
+    "body": [
+      "原厂介绍白内障超声乳化手术平台以及相关手柄配套技术。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "眼科手术",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Alcon"
+    ],
+    "models": [
+      "CENTURION Vision System"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-dentsply-cerec",
+    "title": "Dentsply Sirona CEREC 数字口腔修复体系",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Dentsply Sirona",
+    "source_url": "https://www.dentsplysirona.com/en-us/explore/cad-cam/product-topics/cerec.html",
+    "date": "",
+    "summary": "资料梳理口内扫描、设计、加工和烧结等口腔修复流程。",
+    "body": [
+      "资料梳理口内扫描、设计、加工和烧结等口腔修复流程。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "口腔修复",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Dentsply Sirona"
+    ],
+    "models": [
+      "Primescan 2",
+      "Primescan AC",
+      "CEREC Primemill",
+      "CEREC SpeedFire"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-dentsply-primemill",
+    "title": "Dentsply Sirona CEREC Primemill 口腔修复加工机",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Dentsply Sirona",
+    "source_url": "https://www.dentsplysirona.com/en-us/discover/discover-by-brand/cerec-primemill.html",
+    "date": "",
+    "summary": "原厂产品页介绍椅旁 CAD/CAM 修复加工设备及相关工作流程。",
+    "body": [
+      "原厂产品页介绍椅旁 CAD/CAM 修复加工设备及相关工作流程。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "口腔修复",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Dentsply Sirona"
+    ],
+    "models": [
+      "CEREC Primemill"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-dentsply-prime-guide",
+    "title": "Dentsply Sirona 口腔数字化设备工作指南",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Dentsply Sirona",
+    "source_url": "https://www.dentsplysirona.com/content/dam/master/regions-countries/north-america/usa/product-categories/cad-cam-chairside-dentistry/CER-EN-US-Document-Prime-Companion.pdf.coredownload.pdf",
+    "date": "",
+    "summary": "该原厂资料包含设备工作流程、材料加工和基础维护主题，须按型号及软件版本核对。",
+    "body": [
+      "该原厂资料包含设备工作流程、材料加工和基础维护主题，须按型号及软件版本核对。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "口腔修复",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Dentsply Sirona"
+    ],
+    "models": [
+      "Primescan Connect",
+      "Primescan AC",
+      "CEREC Primemill",
+      "CEREC SpeedFire",
+      "Primeprint"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-arjo-sara-stedy",
+    "title": "Arjo Sara Stedy 起立转移辅助设备",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Arjo",
+    "source_url": "https://www.arjo.com/int/products/patient-handling/standing-and-raising-aid/sara-stedy/",
+    "date": "",
+    "summary": "Sara Stedy 为非电动坐站转移辅助设备，厂商页面说明适用条件与设备结构。",
+    "body": [
+      "Sara Stedy 为非电动坐站转移辅助设备，厂商页面说明适用条件与设备结构。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "患者转移",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Arjo"
+    ],
+    "models": [
+      "Sara Stedy",
+      "Sara Stedy Compact"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-arjo-maxi-move",
+    "title": "Arjo Maxi Move 患者移位吊机",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Arjo",
+    "source_url": "https://www.arjo.com/en-gb/products/patient-handling/floor-lifters/maxi-move/",
+    "date": "",
+    "summary": "厂商介绍落地式患者移位设备，适配用途及吊带需结合具体配置确认。",
+    "body": [
+      "厂商介绍落地式患者移位设备，适配用途及吊带需结合具体配置确认。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "患者转移",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Arjo"
+    ],
+    "models": [
+      "Maxi Move"
+    ],
+    "region": "英国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-arjo-maxi-ifu",
+    "title": "Arjo Maxi Move 患者移位吊机操作说明",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Arjo",
+    "source_url": "https://qbank.arjo.com/productdocumentation/001.25060.EN%20rev.%2019.pdf",
+    "date": "",
+    "summary": "原厂说明书涉及设备操作与患者移位，操作应核对现场设备与吊带版本。",
+    "body": [
+      "原厂说明书涉及设备操作与患者移位，操作应核对现场设备与吊带版本。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "患者转移",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Arjo"
+    ],
+    "models": [
+      "Maxi Move"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-arjo-maxi-move5",
+    "title": "Arjo Maxi Move 5 患者移位吊机",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Arjo",
+    "source_url": "https://www.arjo.com/en-ZA/products/patient-handling/floor-lifters/maxi-move-5/",
+    "date": "",
+    "summary": "厂商将该设备列为患者移位落地吊机，介绍其转移及照护用途。",
+    "body": [
+      "厂商将该设备列为患者移位落地吊机，介绍其转移及照护用途。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "患者转移",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Arjo"
+    ],
+    "models": [
+      "Maxi Move 5"
+    ],
+    "region": "南非",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-arjo-lift-guide",
+    "title": "Arjo 起立辅助及落地吊机技术参考目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Arjo",
+    "source_url": "https://qbank.arjo.com/productdocumentation/Arjo.Sara%20and%20Floor%20Lifts%20Catalog.Technical%20Reference%20Guide1.0.INT.EN.pdf.pdf",
+    "date": "",
+    "summary": "原厂技术参考目录按产品系列整理起立辅助及落地吊机。",
+    "body": [
+      "原厂技术参考目录按产品系列整理起立辅助及落地吊机。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "患者转移",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Arjo"
+    ],
+    "models": [
+      "Sara Flex",
+      "Sara Plus",
+      "Sara Stedy",
+      "Maxi Move",
+      "Maxi 500",
+      "Maxi Twin"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-hillrom-progressa",
+    "title": "Hillrom Progressa ICU 病床说明书",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "Hillrom",
+    "source_url": "https://www.hillrom.com/content/dam/hillrom-aem/emea/en/marketing/products/progressa-bed/171528_17.pdf",
+    "date": "",
+    "summary": "原厂 ICU 病床使用说明，涵盖病床使用与安全信息，需对应现场具体版本。",
+    "body": [
+      "原厂 ICU 病床使用说明，涵盖病床使用与安全信息，需对应现场具体版本。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "重症病床",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Hillrom"
+    ],
+    "models": [
+      "Progressa"
+    ],
+    "region": "欧洲",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-hillrom-centrella",
+    "title": "Hillrom Centrella Smart+ 病床产品资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Hillrom",
+    "source_url": "https://www.hillrom.com/content/dam/hillrom-aem/us/en/marketing/products/centrella-smart-bed/documents/203601-EN-r6_Centrella_Spec-Sheet-LR.pdf",
+    "date": "",
+    "summary": "原厂规格资料区分基础型号和可选功能，可用于核对配置。",
+    "body": [
+      "原厂规格资料区分基础型号和可选功能，可用于核对配置。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "医院病床",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Hillrom"
+    ],
+    "models": [
+      "Centrella Smart+"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-hillrom-progressa-sheet",
+    "title": "Hillrom Progressa ICU 病床规格资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Hillrom",
+    "source_url": "https://www.hillrom.com/content/dam/hillrom-aem/us/en/marketing/products/progressa-bed/documents/US-CS157-220035_Progressa-Bed_Tech-Spec-Sheet.pdf",
+    "date": "",
+    "summary": "厂家介绍重症病床的主要结构与功能配置。",
+    "body": [
+      "厂家介绍重症病床的主要结构与功能配置。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "重症病床",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Hillrom"
+    ],
+    "models": [
+      "Progressa"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-linet-eleganza1",
+    "title": "LINET Eleganza 1 医院病床",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "LINET",
+    "source_url": "https://www.linet.com/en-GB/products/beds-stretchers-chairs/acute-care/eleganza-1",
+    "date": "",
+    "summary": "原厂页面介绍普通病房病床的功能，并列出产品说明与技术参数入口。",
+    "body": [
+      "原厂页面介绍普通病房病床的功能，并列出产品说明与技术参数入口。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "医院病床",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "LINET"
+    ],
+    "models": [
+      "Eleganza 1"
+    ],
+    "region": "英国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-linet-icu",
+    "title": "LINET 重症病床产品目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "LINET",
+    "source_url": "https://www.linet.com/en/products/beds-stretchers-chairs/intensive-care",
+    "date": "",
+    "summary": "原厂重症病床分类列出不同系列及型号，便于后续查找对应专页。",
+    "body": [
+      "原厂重症病床分类列出不同系列及型号，便于后续查找对应专页。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "重症病床",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "LINET"
+    ],
+    "models": [
+      "Essenza 400",
+      "Multicare X",
+      "Multicare",
+      "Eleganza 5",
+      "Eleganza 4"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-linet-video-guides",
+    "title": "LINET 病床与转运设备视频指南",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "LINET",
+    "source_url": "https://www.linet.com/en/video-guides",
+    "date": "",
+    "summary": "厂商分类提供重症病床及转运担架等设备的视频指南入口。",
+    "body": [
+      "厂商分类提供重症病床及转运担架等设备的视频指南入口。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "病床与转运",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "LINET"
+    ],
+    "models": [
+      "Multicare X",
+      "Multicare",
+      "Eleganza 4",
+      "Eleganza 5",
+      "Sprint 100",
+      "Sprint 200",
+      "Sprint 200E",
+      "Sprint 400"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-linet-opticare",
+    "title": "LINET OptiCare 病床床垫",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "LINET",
+    "source_url": "https://www.linet.com/en/products/mattresses/active-systems/optimal-immension/Opticare",
+    "date": "",
+    "summary": "原厂页面介绍配套床垫，并区分适配 Multicare X 和其他病床的版本。",
+    "body": [
+      "原厂页面介绍配套床垫，并区分适配 Multicare X 和其他病床的版本。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "病床床垫",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "LINET"
+    ],
+    "models": [
+      "OptiCare",
+      "OptiCare X"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-magnus",
+    "title": "Getinge Maquet Magnus 手术台系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/sea/products/maquet-magnus-operating-table-system/",
+    "date": "",
+    "summary": "厂商介绍模块化手术台系统及手术体位相关应用。",
+    "body": [
+      "厂商介绍模块化手术台系统及手术体位相关应用。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Magnus"
+    ],
+    "region": "东南亚",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-otesus",
+    "title": "Getinge Maquet Otesus 手术台系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/sea/products/maquet-otesus/",
+    "date": "",
+    "summary": "厂商产品页介绍系统式手术台及配套方案。",
+    "body": [
+      "厂商产品页介绍系统式手术台及配套方案。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Otesus"
+    ],
+    "region": "东南亚",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-meera",
+    "title": "Getinge Maquet Meera 移动式手术台",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/sea/products/maquet-meera/",
+    "date": "",
+    "summary": "厂商产品页介绍移动手术台及体位调整应用。",
+    "body": [
+      "厂商产品页介绍移动手术台及体位调整应用。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Meera"
+    ],
+    "region": "东南亚",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-yuno2",
+    "title": "Getinge Maquet Yuno II 移动式手术台",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/sea/products/maquet-yuno-2/",
+    "date": "",
+    "summary": "厂商介绍该手术台用于骨科、创伤和神经外科等工作流程。",
+    "body": [
+      "厂商介绍该手术台用于骨科、创伤和神经外科等工作流程。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Yuno II"
+    ],
+    "region": "东南亚",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-tables",
+    "title": "Getinge 手术台系列产品彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/dam/hospital/documents/english/getinge-range-of-operating-tables-brochure-anz-63567-en.pdf",
+    "date": "",
+    "summary": "原厂对照资料列出不同移动手术台型号及相关配置，须核对具体版本和附件。",
+    "body": [
+      "原厂对照资料列出不同移动手术台型号及相关配置，须核对具体版本和附件。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Alphamaxx",
+      "Maquet Meera",
+      "Maquet Yuno II"
+    ],
+    "region": "澳大利亚和新西兰",
+    "status": "厂商公开"
+  },
+  {
+    "id": "care-getinge-accessories",
+    "title": "Getinge 手术台配件与兼容性目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Getinge",
+    "source_url": "https://www.getinge.com/dam/hospital/documents/english/maquet-operating-tables-accessories-catalog-en-global.pdf",
+    "date": "",
+    "summary": "原厂配件目录含多个台型的配件兼容信息，使用时须核对具体型号与安装限制。",
+    "body": [
+      "原厂配件目录含多个台型的配件兼容信息，使用时须核对具体型号与安装限制。",
+      "使用、维护和附件适配应以设备实物对应地区及版本的厂商说明书为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "手术台配件",
+      "厂家公开资料"
+    ],
+    "brands": [
+      "Getinge"
+    ],
+    "models": [
+      "Maquet Magnus",
+      "Maquet Otesus",
+      "Maquet Meera",
+      "Maquet Yuno II",
+      "Alphamaxx"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  }
+]

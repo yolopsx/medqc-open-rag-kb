@@ -1,0 +1,852 @@
+[
+  {
+    "id": "equip-bd-alaris-pump",
+    "title": "BD Alaris Pump Module 输液模块",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "BD",
+    "source_url": "https://www.bd.com/en-us/products-and-solutions/products/product-families/bd-alaris-pump-module",
+    "date": "",
+    "summary": "大容量输液模块，厂商页面提供产品概览及用户手册、清洁资料入口。",
+    "body": [
+      "大容量输液模块，厂商页面提供产品概览及用户手册、清洁资料入口。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "BD"
+    ],
+    "models": [
+      "Alaris Pump Module"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-bd-alaris-system",
+    "title": "BD Alaris 输液系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "BD",
+    "source_url": "https://www.bd.com/en-us/products-and-solutions/products/product-brands/alaris",
+    "date": "",
+    "summary": "模块化输液平台，覆盖输液、注射和患者自控镇痛等模块与信息互联。",
+    "body": [
+      "模块化输液平台，覆盖输液、注射和患者自控镇痛等模块与信息互联。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "BD"
+    ],
+    "models": [
+      "Alaris Infusion System"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-bd-alaris-pk-manual",
+    "title": "Alaris PK 注射泵使用说明书",
+    "category": "设备资料",
+    "kind": "使用说明书",
+    "issuer": "BD",
+    "source_url": "https://www.bd.com/documents/international/guides/directions-for-use/infusion/1000DF00331.pdf",
+    "date": "",
+    "summary": "厂商英文说明书介绍设备用途、运行模式和警示，适用版本及兼容性须核对原文。",
+    "body": [
+      "厂商英文说明书介绍设备用途、运行模式和警示，适用版本及兼容性须核对原文。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "注射泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "BD"
+    ],
+    "models": [
+      "Alaris PK"
+    ],
+    "region": "国际",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "equip-bd-syringe-compatibility",
+    "title": "BD 注射器与注射泵兼容性资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "BD",
+    "source_url": "https://www.bd.com/content/dam/bd-assets/na/medication-delivery-solutions/documents/brochure/bd-21746-bd-syringe-pump-compatibility-brochure.pdf",
+    "date": "",
+    "summary": "讨论注射器与注射泵配合相关的影响因素，可供耗材兼容性管理参考。",
+    "body": [
+      "讨论注射器与注射泵配合相关的影响因素，可供耗材兼容性管理参考。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "注射泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "BD"
+    ],
+    "models": [
+      "Alaris Syringe"
+    ],
+    "region": "国际",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "equip-bbraun-infusomat-space",
+    "title": "B. Braun Infusomat Space 容积输液泵",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "B. Braun",
+    "source_url": "https://catalogs.bbraun.com/en-01/p/PRID00001229/infusomat-space",
+    "date": "",
+    "summary": "容积式输液泵，可作为单机或 Space 系统的一部分，页面介绍配套管路与网络集成。",
+    "body": [
+      "容积式输液泵，可作为单机或 Space 系统的一部分，页面介绍配套管路与网络集成。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "B. Braun"
+    ],
+    "models": [
+      "Infusomat Space"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-bbraun-space-system",
+    "title": "B. Braun Space 输液系统",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "B. Braun",
+    "source_url": "https://catalogs.bbraun.com/en-01/c/PRODUCTS0000000575/space-system",
+    "date": "",
+    "summary": "Space 产品目录列出注射泵、容积泵及相关配件。",
+    "body": [
+      "Space 产品目录列出注射泵、容积泵及相关配件。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "B. Braun"
+    ],
+    "models": [
+      "Perfusor Space",
+      "Infusomat Space"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-bbraun-spaceplus",
+    "title": "B. Braun Spaceplus 输液系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "B. Braun",
+    "source_url": "https://www.bbraun.com/en/products-and-solutions/therapies/infusion-therapy/automated-infusion-pumps-spaceplus.html",
+    "date": "",
+    "summary": "厂商介绍 Spaceplus 输液系统及容积式、注射式设备的界面和系统配置。",
+    "body": [
+      "厂商介绍 Spaceplus 输液系统及容积式、注射式设备的界面和系统配置。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "B. Braun"
+    ],
+    "models": [
+      "Spaceplus Infusomat",
+      "Spaceplus Perfusor"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-fresenius-agilia-vp-mc",
+    "title": "Agilia VP MC 容积输液泵",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Fresenius Kabi",
+    "source_url": "https://www.fresenius-kabi.com/pe/productos/dispositivos-medicos/agilia--vp-mc",
+    "date": "",
+    "summary": "秘鲁厂商页面提供产品用途介绍及西班牙文用户手册入口。",
+    "body": [
+      "秘鲁厂商页面提供产品用途介绍及西班牙文用户手册入口。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "Fresenius Kabi"
+    ],
+    "models": [
+      "Agilia VP MC"
+    ],
+    "region": "秘鲁",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-fresenius-agilia-vp-mc-brochure",
+    "title": "Agilia VP MC / WiFi 输液泵彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Fresenius Kabi",
+    "source_url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/medtech/agilia-connect-vp/IFT264%20Agilia%20VPMC%20Connect%20Data%20Sheet.pdf.coredownload.inline.pdf",
+    "date": "",
+    "summary": "英国厂商产品资料介绍两款容积输液泵，型号和地区配置需结合实际设备核实。",
+    "body": [
+      "英国厂商产品资料介绍两款容积输液泵，型号和地区配置需结合实际设备核实。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "Fresenius Kabi"
+    ],
+    "models": [
+      "Agilia VP MC",
+      "Agilia VP MC WiFi"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-fresenius-agilia-manuals",
+    "title": "Fresenius Kabi 输液设备说明书目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Fresenius Kabi",
+    "source_url": "https://www.fresenius-kabi.com/br/bulas/produtos-para-saude",
+    "date": "",
+    "summary": "巴西厂商目录提供不同型号输液泵与注射泵的葡萄牙语说明书入口。",
+    "body": [
+      "巴西厂商目录提供不同型号输液泵与注射泵的葡萄牙语说明书入口。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "Fresenius Kabi"
+    ],
+    "models": [
+      "Agilia VP",
+      "Agilia VP MC",
+      "Injectomat MC Agilia",
+      "Injectomat TIVA Agilia"
+    ],
+    "region": "巴西",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-baxter-iqx-catalog",
+    "title": "Baxter IQX 输液设备目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Baxter",
+    "source_url": "https://catalog.baxter.com/baxterUS/en/Products/Infusion-Therapies-%26-Technologies/Infusion-Systems-%26-Accessories/c/A7B?page=0&q=%3Arelevance%3AproductCategory%3AInfusion%2BSystems%2B%2526%2BAccessories",
+    "date": "",
+    "summary": "美国目录列出输液平台、输液泵和注射泵及相关附件，具体型号和地区版本应核对。",
+    "body": [
+      "美国目录列出输液平台、输液泵和注射泵及相关附件，具体型号和地区版本应核对。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "输液泵",
+      "厂商资料"
+    ],
+    "brands": [
+      "Baxter"
+    ],
+    "models": [
+      "Spectrum IQ",
+      "Novum IQ Syringe Pump"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-fmc-dialysis-machines",
+    "title": "Fresenius Medical Care 血液透析设备目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Fresenius Medical Care",
+    "source_url": "https://freseniusmedicalcare.com/en/healthcare-professionals/hemodialysis/machines/machines-overview/",
+    "date": "",
+    "summary": "厂商目录介绍 6008、5008S 和 4008S 血液透析设备系列。",
+    "body": [
+      "厂商目录介绍 6008、5008S 和 4008S 血液透析设备系列。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血液透析机",
+      "厂商资料"
+    ],
+    "brands": [
+      "Fresenius Medical Care"
+    ],
+    "models": [
+      "6008 CAREsystem",
+      "5008S CorDiax",
+      "4008S classix"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-steris-amsco-400",
+    "title": "STERIS AMSCO 400 蒸汽灭菌器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "STERIS",
+    "source_url": "https://www.steris.com/healthcare/products/steam-sterilizers/amsco-400-series-medium-steam-sterilizer",
+    "date": "",
+    "summary": "中型蒸汽灭菌器产品页介绍腔体及门体配置。",
+    "body": [
+      "中型蒸汽灭菌器产品页介绍腔体及门体配置。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "灭菌器",
+      "厂商资料"
+    ],
+    "brands": [
+      "STERIS"
+    ],
+    "models": [
+      "AMSCO 400"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-steris-amsco-600",
+    "title": "STERIS AMSCO 600 蒸汽灭菌器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "STERIS",
+    "source_url": "https://www.steris.com/Healthcare/Products/Steam-Sterilizers/AMSCO-600-Medium-Steam-Sterilizer",
+    "date": "",
+    "summary": "蒸汽灭菌器产品页介绍设备配置和灭菌流程类别。",
+    "body": [
+      "蒸汽灭菌器产品页介绍设备配置和灭菌流程类别。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "灭菌器",
+      "厂商资料"
+    ],
+    "brands": [
+      "STERIS"
+    ],
+    "models": [
+      "AMSCO 600"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-steris-vpro-max",
+    "title": "STERIS V-PRO maX 低温灭菌系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "STERIS",
+    "source_url": "https://www.steris.com/healthcare/products/v-pro-sterilizers/v-pro-max-low-temperature-sterilization-system/",
+    "date": "",
+    "summary": "厂商页面介绍低温灭菌系统，注明该型号在北美已由更新型号替代。",
+    "body": [
+      "厂商页面介绍低温灭菌系统，注明该型号在北美已由更新型号替代。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "灭菌器",
+      "厂商资料"
+    ],
+    "brands": [
+      "STERIS"
+    ],
+    "models": [
+      "V-PRO maX"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-steris-vpro-max2",
+    "title": "STERIS V-PRO maX 2 低温灭菌系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "STERIS",
+    "source_url": "https://www.steris.com/healthcare/products/v-pro-sterilizers/v-pro-max-2-low-temperature-sterilization-system",
+    "date": "",
+    "summary": "介绍用于已适当清洁和准备器械的低温终末灭菌设备。",
+    "body": [
+      "介绍用于已适当清洁和准备器械的低温终末灭菌设备。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "灭菌器",
+      "厂商资料"
+    ],
+    "brands": [
+      "STERIS"
+    ],
+    "models": [
+      "V-PRO maX 2"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-steris-vpro-max2-brochure",
+    "title": "STERIS V-PRO maX 2 资料页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "STERIS",
+    "source_url": "https://ww1.steris.com/onbDocs/V489/0/3686300.pdf",
+    "date": "",
+    "summary": "厂商公开资料介绍设备的用途及配套灭菌剂，适配范围以原始资料和器械说明为准。",
+    "body": [
+      "厂商公开资料介绍设备的用途及配套灭菌剂，适配范围以原始资料和器械说明为准。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "灭菌器",
+      "厂商资料"
+    ],
+    "brands": [
+      "STERIS"
+    ],
+    "models": [
+      "V-PRO maX 2"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-medtronic-ft10",
+    "title": "Medtronic Valleylab FT10 高频电外科发生器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Medtronic",
+    "source_url": "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/electrosurgical-hardware/electrosurgical-generators-monitors/valleylab-ft10-electrosurgical-generator.html",
+    "date": "",
+    "summary": "厂商介绍单极、双极手术能量设备及组织阻抗感知功能，并提供相关资料。",
+    "body": [
+      "厂商介绍单极、双极手术能量设备及组织阻抗感知功能，并提供相关资料。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "高频电刀",
+      "厂商资料"
+    ],
+    "brands": [
+      "Medtronic"
+    ],
+    "models": [
+      "Valleylab FT10"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-medtronic-ft10-spec",
+    "title": "Valleylab FT10 设备规格资料",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Medtronic",
+    "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/electrosurgical-hardware/ft10-electrosurgery-generator-specifications-information-sheet.pdf",
+    "date": "",
+    "summary": "厂商规格表涵盖设备接口、环境要求和供电等信息，使用时需确认具体版本。",
+    "body": [
+      "厂商规格表涵盖设备接口、环境要求和供电等信息，使用时需确认具体版本。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "高频电刀",
+      "厂商资料"
+    ],
+    "brands": [
+      "Medtronic"
+    ],
+    "models": [
+      "Valleylab FT10"
+    ],
+    "region": "美国",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "equip-medtronic-ft10-sheet",
+    "title": "Valleylab FT10 产品介绍页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Medtronic",
+    "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/electrosurgical-hardware/valleylab-ft10-electrosurgical-generator-information-sheet.pdf",
+    "date": "",
+    "summary": "厂商介绍 FT10 的能量输出与组织感知特性，性能表述及比较条件见原文。",
+    "body": [
+      "厂商介绍 FT10 的能量输出与组织感知特性，性能表述及比较条件见原文。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "高频电刀",
+      "厂商资料"
+    ],
+    "brands": [
+      "Medtronic"
+    ],
+    "models": [
+      "Valleylab FT10"
+    ],
+    "region": "美国",
+    "status": "厂商公开（自动访问受限）"
+  },
+  {
+    "id": "equip-roche-cobas-pure",
+    "title": "Roche cobas pure 生化免疫分析系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Roche Diagnostics",
+    "source_url": "https://diagnostics.roche.com/global/en/products/systems/cobas-pure-integrated-solutions-sys-351.html",
+    "date": "",
+    "summary": "厂商介绍模块化临床化学与免疫分析系统及其配置。",
+    "body": [
+      "厂商介绍模块化临床化学与免疫分析系统及其配置。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "检验分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Roche Diagnostics"
+    ],
+    "models": [
+      "cobas pure"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-roche-cobas-pro",
+    "title": "Roche cobas pro 生化免疫分析系统",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Roche Diagnostics",
+    "source_url": "https://diagnostics.roche.com/us/en/products/systems/cobas-pro-integrated-solutions.html",
+    "date": "",
+    "summary": "厂商介绍面向中高检测量实验室的模块化临床化学与免疫分析系统。",
+    "body": [
+      "厂商介绍面向中高检测量实验室的模块化临床化学与免疫分析系统。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "检验分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Roche Diagnostics"
+    ],
+    "models": [
+      "cobas pro"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-roche-cobas-pro-brochure",
+    "title": "Roche cobas pro 产品手册",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Roche Diagnostics",
+    "source_url": "https://diagnostics.roche.com/content/dam/diagnostics/Blueprint/en/pdf/cps/cobas-pro/MC--05530-External-cobas%20pro%20integrated%20solutions%20-%20Product%20Brochure.pdf",
+    "date": "",
+    "summary": "英文产品手册介绍系统组成与实验室工作流程，具体模块配置需与实机核对。",
+    "body": [
+      "英文产品手册介绍系统组成与实验室工作流程，具体模块配置需与实机核对。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "检验分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Roche Diagnostics"
+    ],
+    "models": [
+      "cobas pro"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-sysmex-xn2000",
+    "title": "Sysmex XN-2000 全自动血液分析仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Sysmex",
+    "source_url": "https://www.sysmex.com/en-us/lab-solutions/hematology/xn-series/xn-2000",
+    "date": "",
+    "summary": "厂商产品页介绍 XN-2000 血液分析系统和实验室配置。",
+    "body": [
+      "厂商产品页介绍 XN-2000 血液分析系统和实验室配置。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血液分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Sysmex"
+    ],
+    "models": [
+      "XN-2000"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-sysmex-xn2000-spec",
+    "title": "Sysmex XN-2000 规格表",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Sysmex",
+    "source_url": "https://www.sysmex.com/-/media/project/sysmex/sysmex/documents/brochures/xn-2000-specsheet_en.pdf?sc_lang=en-us",
+    "date": "",
+    "summary": "厂家规格页介绍 XN-2000 的分析模块与自动化工作流。",
+    "body": [
+      "厂家规格页介绍 XN-2000 的分析模块与自动化工作流。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血液分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Sysmex"
+    ],
+    "models": [
+      "XN-2000"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-sysmex-xn-compact",
+    "title": "Sysmex XN 系列紧凑自动化彩页",
+    "category": "设备资料",
+    "kind": "产品彩页",
+    "issuer": "Sysmex",
+    "source_url": "https://www.sysmex.com/-/media/project/sysmex/sysmex/documents/brochures/xn-series-compact-automation-brochure.pdf?sc_lang=fr-ca",
+    "date": "",
+    "summary": "英文产品彩页列出 XN 系列不同配置及选配模块。",
+    "body": [
+      "英文产品彩页列出 XN 系列不同配置及选配模块。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血液分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Sysmex"
+    ],
+    "models": [
+      "XN-1000",
+      "XN-2000",
+      "XN-3100"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-sysmex-blood-bank",
+    "title": "Sysmex XN 血站模式资料",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Sysmex",
+    "source_url": "https://www.sysmex.com/-/media/project/sysmex/sysmex/documents/scientificeducation/scientific-resources/xn-with-blood-bank-mode.pdf?sc_lang=en-us",
+    "date": "",
+    "summary": "厂家专业资料介绍血站模式的应用、许可及系统要求。",
+    "body": [
+      "厂家专业资料介绍血站模式的应用、许可及系统要求。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "血液分析仪",
+      "厂商资料"
+    ],
+    "brands": [
+      "Sysmex"
+    ],
+    "models": [
+      "XN-1000",
+      "XN-2000"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-abbott-id-now",
+    "title": "Abbott ID NOW 分子检测仪",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Abbott",
+    "source_url": "https://www.globalpointofcare.abbott/us/en/product-details/id-now.html",
+    "date": "",
+    "summary": "厂家介绍即时分子检测设备，并提供培训资源入口。",
+    "body": [
+      "厂家介绍即时分子检测设备，并提供培训资源入口。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "即时检验",
+      "厂商资料"
+    ],
+    "brands": [
+      "Abbott"
+    ],
+    "models": [
+      "ID NOW"
+    ],
+    "region": "美国",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-elekta-versa-hd",
+    "title": "Elekta Versa HD 放射治疗设备",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Elekta",
+    "source_url": "https://www.elekta.com/products/radiation-therapy/versa-hd/",
+    "date": "",
+    "summary": "厂商介绍医用直线加速器系统及其影像引导和立体定向放疗功能。",
+    "body": [
+      "厂商介绍医用直线加速器系统及其影像引导和立体定向放疗功能。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放疗设备",
+      "厂商资料"
+    ],
+    "brands": [
+      "Elekta"
+    ],
+    "models": [
+      "Versa HD"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-elekta-harmony",
+    "title": "Elekta Harmony 医用直线加速器",
+    "category": "设备资料",
+    "kind": "产品资料",
+    "issuer": "Elekta",
+    "source_url": "https://www.elekta.com/products/radiation-therapy/harmony/",
+    "date": "",
+    "summary": "厂商介绍 Harmony 放疗直线加速器系统。",
+    "body": [
+      "厂商介绍 Harmony 放疗直线加速器系统。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放疗设备",
+      "厂商资料"
+    ],
+    "brands": [
+      "Elekta"
+    ],
+    "models": [
+      "Harmony"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  },
+  {
+    "id": "equip-elekta-radiotherapy-portfolio",
+    "title": "Elekta 放射治疗产品目录",
+    "category": "设备资料",
+    "kind": "资料入口",
+    "issuer": "Elekta",
+    "source_url": "https://www.elekta.com/products/radiation-therapy/",
+    "date": "",
+    "summary": "厂商放射治疗产品目录提供不同治疗设备的产品入口。",
+    "body": [
+      "厂商放射治疗产品目录提供不同治疗设备的产品入口。",
+      "本条为厂商公开资料索引；实际使用、维护和适用范围应以对应设备版本的原厂文件为准。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放疗设备",
+      "厂商资料"
+    ],
+    "brands": [
+      "Elekta"
+    ],
+    "models": [
+      "Elekta Unity",
+      "Elekta Harmony"
+    ],
+    "region": "国际",
+    "status": "厂商公开"
+  }
+]

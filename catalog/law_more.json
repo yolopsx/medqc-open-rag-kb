@@ -1,0 +1,388 @@
+[
+  {
+    "id": "law-more-imports",
+    "title": "政府采购进口产品管理办法",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "财政部",
+    "source_url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/2007zcfb/200805/t20080519_29029.htm",
+    "date": "2007-12-27",
+    "summary": "明确政府采购进口产品审核和论证的历史制度框架。",
+    "body": [
+      "文件就采购进口产品条件、审核资料、专家论证及采购环节作出规定。",
+      "文件较早，具体项目应同时核对现行本国产品标准和当地最新审批程序，不能仅凭品牌判断产品产地。"
+    ],
+    "aliases": [],
+    "tags": [
+      "进口产品",
+      "财库2007 119号",
+      "采购审核"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-domestic-standard",
+    "title": "国务院办公厅关于在政府采购中实施本国产品标准及相关政策的通知",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "国务院办公厅",
+    "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202509/t20250930_3973725.htm",
+    "date": "2025-09-28",
+    "summary": "规定政府采购本国产品标准及平等竞争政策，自2026年1月1日起施行。",
+    "body": [
+      "认定涉及境内生产、分产品组件成本比例以及特定产品关键组件和工序等要求，部分条件按政策分步落实。",
+      "品牌、投资者国别和企业所有制不等同于产品产地；具体产品要求尚未实施时按文件规定处理。"
+    ],
+    "aliases": [],
+    "tags": [
+      "本国产品",
+      "国办发2025 34号",
+      "公平竞争"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-domestic-implementation",
+    "title": "关于贯彻落实政府采购中本国产品标准及相关政策的意见",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "财政部、工业和信息化部",
+    "source_url": "https://gks.mof.gov.cn/guizhangzhidu/202512/t20251219_3979568.htm",
+    "date": "2025-12-15",
+    "summary": "部署本国产品标准和配套采购政策落地。",
+    "body": [
+      "意见要求把相关政策融入采购需求、采购文件、合同和履约验收等环节，并完善部门协同。",
+      "设备采购应依据适用的具体产品条件及配套细则留存核验资料，不以企业性质替代判断。"
+    ],
+    "aliases": [],
+    "tags": [
+      "财库2025 30号",
+      "本国产品",
+      "履约验收"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-experts",
+    "title": "政府采购评审专家管理办法",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "财政部",
+    "source_url": "https://www.mof.gov.cn/gkml/caizhengwengao/wg2016/wg201612/201704/t20170424_2586519.htm",
+    "date": "2016-11-18",
+    "summary": "规定政府采购评审专家选聘、抽取、使用和监督管理。",
+    "body": [
+      "文件强调独立评审、专家库管理、回避与履职责任，并规定特定复杂项目选取专家的程序。",
+      "财政部2026年公开征求修订意见，征求意见稿不等于正式实施文件；应核对最终发布情况。"
+    ],
+    "aliases": [],
+    "tags": [
+      "评审专家",
+      "随机抽取",
+      "财库2016 198号"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-non-tender",
+    "title": "政府采购非招标采购方式管理办法",
+    "category": "法规",
+    "kind": "部门规章",
+    "issuer": "财政部",
+    "source_url": "https://www.mof.gov.cn/gp/xxgkml/tfs/201401/t20140102_2510302.htm",
+    "date": "2013-12-19",
+    "summary": "规范竞争性谈判、单一来源采购及询价。",
+    "body": [
+      "规定适用条件、组织程序和参与各方职责，非招标并不意味着可以省略法定程序。",
+      "选择方式前应核对采购项目性质、具体适用条件与法定审批要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "财政部74号令",
+      "谈判",
+      "单一来源",
+      "询价"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-negotiation",
+    "title": "政府采购竞争性磋商采购方式管理暂行办法",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "财政部",
+    "source_url": "https://gks.mof.gov.cn/guizhangzhidu/201501/t20150120_1182425.htm",
+    "date": "2014-12-31",
+    "summary": "规定竞争性磋商采购的组织、文件与评审要求。",
+    "body": [
+      "磋商文件应根据项目特点和实际需求制定，并明确采购需求、资格条件和评审标准。",
+      "技术与服务条件应符合公平竞争原则；使用时还应核对后续补充修订文件。"
+    ],
+    "aliases": [],
+    "tags": [
+      "竞争性磋商",
+      "财库2014 214号",
+      "评审"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-metrology-law",
+    "title": "中华人民共和国计量法（2018年修正）",
+    "category": "法规",
+    "kind": "法律",
+    "issuer": "全国人民代表大会常务委员会",
+    "source_url": "https://www.samr.gov.cn/jls/zcfg/jlfg/art/2023/art_76430bfb28eb4269b437f23787d21c7e.html",
+    "date": "2018-10-26",
+    "summary": "计量单位、量值统一和计量监督的基础法律。",
+    "body": [
+      "法律涉及计量标准器具、计量检定和监督管理。",
+      "医院判断某台设备是否属于强制检定范围，应结合具体计量器具目录和使用用途，不能将所有设备一概认定。"
+    ],
+    "aliases": [],
+    "tags": [
+      "计量法",
+      "强制检定",
+      "计量器具"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-metrology-rules",
+    "title": "中华人民共和国计量法实施细则（2022年修正本）",
+    "category": "法规",
+    "kind": "行政法规",
+    "issuer": "国务院、原国家计量局",
+    "source_url": "https://www.samr.gov.cn/jls/zcfg/jlfg/art/2023/art_41061647ce67439b948f1a7ff833bd97.html",
+    "date": "2022-03-29",
+    "summary": "细化计量法的组织实施与计量监督要求。",
+    "body": [
+      "包括计量标准、量值传递、检定以及计量机构职责等内容。",
+      "执行检定与校准管理时，应结合目录、技术规范与具体器具使用情况判定。"
+    ],
+    "aliases": [],
+    "tags": [
+      "计量法实施细则",
+      "检定",
+      "量值溯源"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-device-use-quality",
+    "title": "医疗器械使用质量监督管理办法",
+    "category": "法规",
+    "kind": "部门规章",
+    "issuer": "原国家食品药品监督管理总局",
+    "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_882f2ecb69e843d6bd22e01de88a7bf4.html",
+    "date": "2015-10-21",
+    "summary": "规范医疗器械使用单位的质量管理和监督。",
+    "body": [
+      "覆盖质量管理制度、采购验收、贮存维护、档案和监督检查等环节。",
+      "应结合更新的医疗器械监督管理条例及其他现行要求建立设备全生命周期管理制度。"
+    ],
+    "aliases": [],
+    "tags": [
+      "18号令",
+      "使用质量",
+      "维护档案"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-inspection-results",
+    "title": "医疗机构检查检验结果互认管理办法",
+    "category": "法规",
+    "kind": "政策文件",
+    "issuer": "国家卫生健康委等部门",
+    "source_url": "https://www.nhc.gov.cn/wjw/c100175/202202/5957fa71357c4649be93ccdad7974860.shtml",
+    "date": "",
+    "summary": "以质量安全为底线规范医疗机构检查检验结果互认。",
+    "body": [
+      "文件要求相关仪器设备按规定开展检定、检测、校准、稳定性测量和保养，并强化质量控制。",
+      "结果互认仍以临床需要和质量控制合格为前提，具体例外及职责应查阅原文。"
+    ],
+    "aliases": [],
+    "tags": [
+      "检查检验",
+      "结果互认",
+      "校准保养"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-radiation-treatment",
+    "title": "放射诊疗管理规定（2016年修订）",
+    "category": "法规",
+    "kind": "部门规章",
+    "issuer": "国家卫生和计划生育委员会",
+    "source_url": "https://www.nhc.gov.cn/wjw/c100221/202201/c7a29190859c4bfeac3a057b0f1415bb/files/%E6%94%BE%E5%B0%84%E8%AF%8A%E7%96%97%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A.pdf",
+    "date": "2016-01-19",
+    "summary": "规范放射诊疗工作和医疗质量安全。",
+    "body": [
+      "规章涉及放射诊疗许可、人员、设备及放射防护管理。",
+      "开展设备质控应结合相应诊疗项目、许可证条件及适用标准，不把不同影像设备的要求混同。"
+    ],
+    "aliases": [],
+    "tags": [
+      "放射诊疗",
+      "许可",
+      "放射防护"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-radiation-protection",
+    "title": "放射性同位素与射线装置安全和防护条例（2019年修订）",
+    "category": "法规",
+    "kind": "行政法规",
+    "issuer": "国务院",
+    "source_url": "https://ecro.mee.gov.cn/fgbz/xzfg/202309/t20230912_1040702.html",
+    "date": "2019-03-02",
+    "summary": "对放射性同位素和射线装置的安全、防护与事故应急作出规定。",
+    "body": [
+      "使用相关装置开展放射诊疗的机构应制定适合项目的质量保证方案并遵守相关监测规范。",
+      "配置和使用放射装置还应结合生态环境、卫生健康等主管部门的许可和监管要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "射线装置",
+      "辐射安全",
+      "质量保证"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-radiation-permit",
+    "title": "放射性同位素与射线装置安全许可管理办法",
+    "category": "法规",
+    "kind": "部门规章",
+    "issuer": "生态环境部",
+    "source_url": "https://www.mee.gov.cn/gzk/gz/202112/t20211214_964123.shtml",
+    "date": "2021-01-04",
+    "summary": "规定辐射安全许可的申请与监管，所链为2021年第四次修正版。",
+    "body": [
+      "办法对有关单位生产、销售和使用放射性同位素与射线装置的许可程序作出规定。",
+      "医院应区分辐射安全许可和放射诊疗许可，并依据设备类型核对具体条件。"
+    ],
+    "aliases": [],
+    "tags": [
+      "辐射安全许可证",
+      "射线装置",
+      "生态环境"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "中国",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-eu-mdr",
+    "title": "欧盟医疗器械法规 Regulation (EU) 2017/745（MDR）",
+    "category": "法规",
+    "kind": "法规",
+    "issuer": "欧洲议会和欧盟理事会",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2017/745",
+    "date": "2017-04-05",
+    "summary": "欧盟医疗器械上市与监管的基础法规，作为国际对照资料。",
+    "body": [
+      "法规覆盖产品分类、合格评定、制造商义务和上市后监督等。",
+      "此文件适用于欧盟监管范围，不可直接替代中国注册、采购或使用要求；应查看整合版本及过渡条款。"
+    ],
+    "aliases": [],
+    "tags": [
+      "MDR",
+      "欧盟",
+      "合格评定"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "欧盟",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-eu-ivdr",
+    "title": "欧盟体外诊断医疗器械法规 Regulation (EU) 2017/746（IVDR）",
+    "category": "法规",
+    "kind": "法规",
+    "issuer": "欧洲议会和欧盟理事会",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2017/746",
+    "date": "2017-04-05",
+    "summary": "欧盟体外诊断医疗器械监管法规，供国际对照。",
+    "body": [
+      "法规覆盖体外诊断产品定义、分类、合格评定和上市后监督等。",
+      "欧盟过渡期和实施安排可能随修订变化，应查阅整合文本；不替代中国境内体外诊断试剂注册要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "IVDR",
+      "欧盟",
+      "体外诊断"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "欧盟",
+    "status": "官方发布"
+  },
+  {
+    "id": "law-more-us-qmsr",
+    "title": "美国医疗器械质量管理体系法规 21 CFR Part 820（QMSR）",
+    "category": "法规",
+    "kind": "法规",
+    "issuer": "美国食品药品监督管理局",
+    "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820",
+    "date": "2024-02-02",
+    "summary": "美国医疗器械生产质量管理法规修订，2026年2月2日起生效。",
+    "body": [
+      "新版法规引入ISO 13485:2016相关质量体系要求，并适用于其规定范围内的成品器械制造商。",
+      "此为美国市场要求，用于跨境合规对照，不能据此替代中国生产或医疗机构使用监管要求。"
+    ],
+    "aliases": [],
+    "tags": [
+      "FDA",
+      "QMSR",
+      "21 CFR 820",
+      "ISO 13485"
+    ],
+    "brands": [],
+    "models": [],
+    "region": "美国",
+    "status": "官方发布"
+  }
+]
